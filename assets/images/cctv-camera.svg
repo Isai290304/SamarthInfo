@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-label="Outdoor surveillance camera">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dce7f3"/>
+      <stop offset="1" stop-color="#8398b3"/>
+    </linearGradient>
+    <linearGradient id="camera" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fafcff"/>
+      <stop offset="1" stop-color="#b9c6d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="560" fill="url(#bg)"/>
+  <rect y="410" width="1000" height="150" fill="#61758f"/>
+  <path d="M0 410h1000v18H0z" fill="#536884"/>
+  <g opacity=".22" fill="#fff">
+    <rect x="70" y="85" width="210" height="300"/>
+    <rect x="720" y="70" width="200" height="315"/>
+  </g>
+  <g transform="translate(170 95)">
+    <path d="M80 15h650v42H80z" fill="#33465f"/>
+    <path d="M80 57h55v95H80z" fill="#33465f"/>
+    <path d="M670 57h60v95h-60z" fill="#33465f"/>
+    <g transform="rotate(-8 390 180)">
+      <rect x="115" y="135" width="520" height="155" rx="42" fill="#26384f"/>
+      <rect x="145" y="155" width="430" height="115" rx="32" fill="url(#camera)"/>
+      <rect x="600" y="178" width="105" height="70" rx="28" fill="#202f43"/>
+      <circle cx="667" cy="213" r="38" fill="#101827"/>
+      <circle cx="667" cy="213" r="24" fill="#65a6db"/>
+      <circle cx="660" cy="205" r="7" fill="#dff3ff"/>
+      <circle cx="220" cy="213" r="12" fill="#4e637d"/>
+    </g>
+  </g>
+  <g fill="#d7e2ef" opacity=".65">
+    <circle cx="95" cy="455" r="5"/>
+    <circle cx="855" cy="465" r="5"/>
+    <circle cx="915" cy="435" r="4"/>
+  </g>
+</svg>
