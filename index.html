@@ -31,8 +31,11 @@
     <header class="site-header">
       <div class="container nav-wrap">
         <a class="brand" href="index.html"
-          ><span class="brand-mark">SI</span
-          ><span
+          ><img
+            class="brand-mark"
+            src="assets/images/logo.jpeg"
+            alt="Samarth Infotech logo"
+          /><span
             >SAMARTH<b>INFOTECH</b
             ><small>COMPUTERS · TECHNOLOGY · SERVICE</small></span
           ></a
@@ -56,7 +59,7 @@
     <main>
       <section class="hero">
         <div class="hero-grid"></div>
-        <div class="container hero-content">
+        <div class="hero-content">
           <div class="hero-copy">
             <span class="eyebrow light"
               ><span></span> YOUR TRUSTED TECHNOLOGY PARTNER</span
@@ -77,11 +80,96 @@
               <div class="proof-avatars">
                 <span>IT</span><span>10+</span><span>✓</span>
               </div>
-              <p><b>Since 2013</b><br />Helping people work smarter</p>
+              <p><b>Since 2023</b><br />Helping people work smarter</p>
             </div>
           </div>
           <div class="hero-visual">
-            <div class="hero-image-main"></div>
+            <div
+              class="hero-carousel"
+              data-carousel
+              role="region"
+              aria-roledescription="carousel"
+              aria-label="Featured technology solutions"
+            >
+              <div class="hero-carousel-track">
+                <div
+                  class="hero-slide hero-slide-one is-active"
+                  aria-label="Custom computer setup"
+                ></div>
+                <div
+                  class="hero-slide hero-slide-two"
+                  aria-hidden="true"
+                  aria-label="Laptop technology"
+                ></div>
+                <div
+                  class="hero-slide hero-slide-three"
+                  aria-hidden="true"
+                  aria-label="Network infrastructure"
+                ></div>
+                <div
+                  class="hero-slide hero-slide-four"
+                  aria-hidden="true"
+                  aria-label="HP technology products"
+                ></div>
+                <div
+                  class="hero-slide hero-slide-five"
+                  aria-hidden="true"
+                  aria-label="Dell technology products"
+                ></div>
+                <div
+                  class="hero-slide hero-slide-six"
+                  aria-hidden="true"
+                  aria-label="Samarth Infotech store"
+                ></div>
+              </div>
+              <button
+                class="carousel-control carousel-prev"
+                type="button"
+                aria-label="Previous slide"
+              >
+                ‹
+              </button>
+              <button
+                class="carousel-control carousel-next"
+                type="button"
+                aria-label="Next slide"
+              >
+                ›
+              </button>
+              <div class="carousel-dots" aria-label="Choose a slide">
+                <button
+                  class="carousel-dot is-active"
+                  type="button"
+                  aria-label="Go to slide 1"
+                  aria-current="true"
+                ></button>
+                <button
+                  class="carousel-dot"
+                  type="button"
+                  aria-label="Go to slide 2"
+                ></button>
+                <button
+                  class="carousel-dot"
+                  type="button"
+                  aria-label="Go to slide 3"
+                ></button>
+                <button
+                  class="carousel-dot"
+                  type="button"
+                  aria-label="Go to slide 4"
+                ></button>
+                <button
+                  class="carousel-dot"
+                  type="button"
+                  aria-label="Go to slide 5"
+                ></button>
+                <button
+                  class="carousel-dot"
+                  type="button"
+                  aria-label="Go to slide 6"
+                ></button>
+              </div>
+            </div>
             <div class="floating-card">
               <span class="float-icon">✦</span>
               <div>
@@ -91,7 +179,7 @@
             </div>
             <div class="hero-orbit orbit-one"></div>
             <div class="hero-orbit orbit-two"></div>
-            <div class="hero-tag">IT SOLUTIONS </div>
+            <div class="hero-tag">IT SOLUTIONS</div>
           </div>
         </div>
         <a class="scroll-cue" href="#services"
@@ -226,6 +314,23 @@
                 >
               </div>
             </article>
+            <article class="service-card">
+              <div class="service-photo photo-software"></div>
+              <div class="service-number">07 / SOFTWARE</div>
+              <div class="service-card-content">
+                <h3>Billing & Accounting Software</h3>
+                <p>
+                  Customized GST billing, accounting, inventory and business
+                  software for shops, offices and institutions.
+                </p>
+                <a
+                  href="services.html#software"
+                  class="round-arrow"
+                  aria-label="Learn about software solutions"
+                  >↗</a
+                >
+              </div>
+            </article>
           </div>
           <div class="center-action">
             <a class="btn btn-outline" href="services.html"
@@ -261,7 +366,7 @@
           <div class="about-visual">
             <div class="about-photo"></div>
             <div class="experience-stamp">
-              <b>Since</b><strong>2013</strong
+              <b>Since</b><strong>2023</strong
               ><small>TECHNOLOGY<br />WITH TRUST</small>
             </div>
           </div>
@@ -269,10 +374,10 @@
             <span class="eyebrow">A DECADE OF DEDICATION</span>
             <h2>Good tech.<br /><em>Honest advice.</em><br />Real support.</h2>
             <p>
-              Samarth Infotech has been your trusted partner in
-              delivering genuine computing solutions at competitive prices. From
-              desktops and laptops to printers, CCTV and peripherals, we offer
-              sales, repairs and expert guidance tailored to your needs.
+              Samarth Infotech has been your trusted partner in delivering
+              genuine computing solutions at competitive prices. From desktops
+              and laptops to printers, CCTV and peripherals, we offer sales,
+              repairs and expert guidance tailored to your needs.
             </p>
             <p>
               We are committed to quality, sourcing original products through
@@ -292,7 +397,8 @@
             <h2>Let's find the right<br /><em>solution for you.</em></h2>
           </div>
           <a class="btn btn-primary" href="contact.html"
-            >Talk to our team <span>↗</span></a>
+            >Talk to our team <span>↗</span></a
+          >
           <div class="cta-decoration">SI</div>
         </div>
       </section>
@@ -301,8 +407,11 @@
       <div class="container footer-main">
         <div class="footer-brand">
           <a class="brand brand-light" href="index.html"
-            ><span class="brand-mark">SI</span
-            ><span
+            ><img
+              class="brand-mark"
+              src="assets/images/logo.jpeg"
+              alt="Samarth Infotech logo"
+            /><span
               >SAMARTH <b>INFOTECH</b
               ><small>COMPUTERS · TECHNOLOGY · SERVICE</small></span
             ></a
@@ -332,9 +441,9 @@
             >samarthinfotechkudal@gmail.com</a
           >
           <p>
-             Guruprasad Complex, Shop No.07, Near Hotel Raaj, Kudal,
-             Sindhudurg, Maharashtra - 416520
-              </p>
+            Guruprasad Complex, Shop No.07, Near Hotel Raaj, Kudal, Sindhudurg,
+            Maharashtra - 416520
+          </p>
         </div>
       </div>
       <div class="container footer-bottom">
@@ -350,7 +459,14 @@
       rel="noopener"
       aria-label="Chat with Samarth Infotech on WhatsApp"
     >
-      <span aria-hidden="true">●</span>
+      <span aria-hidden="true">
+        <svg viewBox="0 0 32 32" role="img" aria-label="WhatsApp">
+          <path
+            fill="currentColor"
+            d="M16.1 3C8.9 3 3 8.8 3 16c0 2.3.6 4.5 1.8 6.5L3 29l6.7-1.8c1.9 1 4 1.6 6.3 1.6 7.2 0 13.1-5.8 13.1-13S23.3 3 16.1 3Zm7.6 18.5c-.3.9-1.8 1.7-2.5 1.8-.7.1-1.5.2-2.5-.1-.6-.2-1.3-.4-2.3-.9-4-1.7-6.6-5.8-6.8-6.1-.2-.3-1.6-2.1-1.6-4s1-2.8 1.4-3.2c.4-.4.8-.5 1.1-.5h.8c.3 0 .6-.1.9.7.3.9 1.1 2.8 1.2 3 .1.2.2.5 0 .8-.2.3-.3.5-.5.8-.2.3-.5.6-.7.8-.2.2-.5.5-.2.9.3.5 1.2 1.9 2.5 3.1 1.7 1.5 3.1 2 3.6 2.2.5.2.8.2 1.1-.1.3-.3 1.3-1.5 1.6-2 .3-.5.6-.4 1-.2.4.2 2.5 1.2 2.9 1.4.4.2.7.3.8.5.1.2.1.9-.2 1.8Z"
+          />
+        </svg>
+      </span>
       <b>WhatsApp</b>
     </a>
     <script src="assets/js/main.js"></script>
