@@ -168,7 +168,7 @@ img {
 .hero {
   background: #fff;
   color: #fff;
-  min-height: 620px;
+  min-height: 720px;
   position: relative;
   overflow: hidden;
 }
@@ -182,23 +182,13 @@ img {
   mask-image: linear-gradient(90deg, black, transparent 90%);
 }
 .hero:after {
-  content: "";
-  position: absolute;
-  width: 600px;
-  height: 600px;
-  border: 1px solid rgba(255, 255, 255, 0.07);
-  border-radius: 50%;
-  right: -100px;
-  top: -180px;
-  box-shadow:
-    0 0 0 70px rgba(255, 255, 255, 0.018),
-    0 0 0 140px rgba(255, 255, 255, 0.014);
+  content: none;
 }
 .hero-content {
   position: relative;
   z-index: 1;
   width: 100%;
-  min-height: 620px;
+  min-height: 720px;
 }
 .hero-copy {
   position: absolute;
@@ -371,7 +361,7 @@ h3 {
 .hero-visual {
   position: absolute;
   inset: 0;
-  height: 620px;
+  height: 720px;
   width: 100%;
   display: flex;
   align-items: center;
@@ -379,7 +369,7 @@ h3 {
 }
 .hero-carousel {
   width: 100%;
-  height: 620px;
+  height: 720px;
   border-radius: 0;
   position: relative;
   z-index: 1;
@@ -408,22 +398,22 @@ h3 {
   );
 }
 .hero-slide-one {
-  background-image: url("../images/background.jpg");
+  background-image: url("../images/UIcarousel/background.jpg");
 }
 .hero-slide-two {
-  background-image: url("../images/Shop.jpg");
+  background-image: url("../images/UIcarousel/Shop.jpg");
 }
 .hero-slide-three {
-  background-image: url("../images/Hp.jpg");
+  background-image: url("../images/UIcarousel/dell.jpg");
 }
 .hero-slide-four {
-  background-image: url("../images/dell.jpg");
+  background-image: url("../images/UIcarousel/lenovo.jpg");
 }
 .hero-slide-five {
-  background-image: url("../images/lenovo.jpg");
+  background-image: url("../images/UIcarousel/printer.jpg");
 }
 .hero-slide-six {
-  background-image: url("../images/printer.jpg");
+  background-image: url("../images/UIcarousel/cctv.jpg");
 }
 .carousel-control {
   position: absolute;
@@ -570,32 +560,46 @@ h3 {
   border-bottom: 1px solid var(--line);
   background: #fff;
 }
-.trust-inner {
-  min-height: 78px;
+.brand-marquee {
+  width: 100%;
+  overflow: hidden;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: #fff;
+}
+.brand-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: brand-marquee 32s linear infinite;
+}
+.brand-marquee:hover .brand-marquee-track {
+  animation-play-state: paused;
+}
+.brand-marquee-group {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 20px;
+  gap: 38px;
+  padding: 14px 19px;
 }
-.trust-inner > span {
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 1.3px;
-  color: #8490a1;
+.brand-marquee img {
+  width: auto;
+  height: 38px;
+  max-width: 116px;
+  object-fit: contain;
+  filter: grayscale(12%);
 }
-.trust-items {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  color: #536176;
-  font: 700 10px var(--heading);
-  letter-spacing: 1px;
+@keyframes brand-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
 }
-.trust-items i {
-  height: 4px;
-  width: 4px;
-  border-radius: 50%;
-  background: var(--orange);
+@media (prefers-reduced-motion: reduce) {
+  .brand-marquee-track {
+    animation: none;
+  }
 }
 .section {
   padding: 105px 0;
@@ -665,22 +669,25 @@ h3 {
   background: linear-gradient(0deg, rgba(11, 25, 43, 0.22), transparent 65%);
 }
 .photo-pc {
-  background-image: url("https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1000&q=82");
+  background-image: url("../images/Categories/BuildCustomPC.jpg");
 }
 .photo-laptop {
-  background-image: url("https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1000&q=82");
+  background-image: url("../images/Categories/laptop.jpg");
 }
 .photo-printer {
-  background-image: url("https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=1000&q=82");
+  background-image: url("../images/Categories/EpsonPrinter.jpeg");
 }
 .photo-upgrade {
-  background-image: url("https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1000&q=82");
+  background-image: url("../images/Categories/UpgradeHardware.jpg");
 }
 .photo-network {
-  background-image: url("https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=82");
+  background-image: url("../images/UIcarousel/network.jpg");
 }
 .photo-cctv {
-  background-image: url("https://images.unsplash.com/photo-1557597774-9d273605d7e7?auto=format&fit=crop&w=1000&q=82");
+  background-image: url("../images/UIcarousel/cctv.jpg");
+}
+.photo-software {
+  background-image: url("../images/Categories/BillingSoftware.jpg");
 }
 .service-number {
   font-size: 9px;
@@ -784,8 +791,7 @@ h3 {
 .story-photo {
   position: absolute;
   inset: 0 35px 25px 0;
-  background: url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1100&q=85")
-    center/cover;
+  background: url("../images/UIcarousel/Shop.jpg") center/cover;
   border-radius: 3px;
 }
 .about-photo:after,
@@ -1278,13 +1284,13 @@ h3 {
     gap: 20px;
   }
   .hero-content {
-    min-height: 560px;
+    min-height: 620px;
   }
   .hero-visual {
-    height: 560px;
+    height: 620px;
   }
   .hero-carousel {
-    height: 560px;
+    height: 620px;
   }
   .about-grid,
   .story-grid {
@@ -1350,10 +1356,10 @@ h3 {
     margin-top: 8px;
   }
   .hero {
-    min-height: 650px;
+    min-height: 700px;
   }
   .hero-content {
-    min-height: 650px;
+    min-height: 700px;
   }
   .hero-copy {
     top: 16px;
@@ -1385,12 +1391,12 @@ h3 {
     margin-top: 18px;
   }
   .hero-visual {
-    height: 650px;
+    height: 700px;
     margin-top: 0;
   }
   .hero-carousel {
     width: 100%;
-    height: 650px;
+    height: 700px;
   }
   .orbit-one {
     width: 300px;
@@ -1418,18 +1424,13 @@ h3 {
   .scroll-cue {
     display: none;
   }
-  .trust-inner {
-    padding: 20px 0;
-    display: block;
+  .brand-marquee-group {
+    gap: 24px;
+    padding: 10px 12px;
   }
-  .trust-inner > span {
-    display: block;
-    margin-bottom: 13px;
-  }
-  .trust-items {
-    gap: 10px;
-    flex-wrap: wrap;
-    font-size: 8px;
+  .brand-marquee img {
+    height: 30px;
+    max-width: 96px;
   }
   .section {
     padding: 72px 0;
@@ -1809,10 +1810,4 @@ h3 {
   .whatsapp-float b {
     display: none;
   }
-}
-.photo-cctv {
-  background-image: url("../images/cctv.jpg");
-}
-.photo-software {
-  background-image: url("../images/background.jpg");
 }
