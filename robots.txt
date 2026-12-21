@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://isai290304.github.io/SamarthInfo/sitemap.xml

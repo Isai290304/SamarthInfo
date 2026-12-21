@@ -415,6 +415,9 @@ h3 {
 .hero-slide-six {
   background-image: url("../images/UIcarousel/cctv.jpg");
 }
+.hero-slide-seven {
+  background-image: url("../images/UIcarousel/offer1.jpg");
+}
 .carousel-control {
   position: absolute;
   top: 50%;
