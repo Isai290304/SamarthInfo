@@ -448,7 +448,7 @@ h3 {
   background-image: url("../images/UIcarousel/printer.jpg");
 }
 .hero-slide-six {
-  background-image: url("../images/UIcarousel/cctv.jpg");
+  background-image: url("../images/UIcarousel/network.jpg");
 }
 .carousel-control {
   position: absolute;
@@ -605,7 +605,7 @@ h3 {
 .brand-marquee-track {
   display: flex;
   width: max-content;
-  animation: brand-marquee 32s linear infinite;
+  animation: brand-marquee 46s linear infinite;
 }
 .brand-marquee:hover .brand-marquee-track {
   animation-play-state: paused;
@@ -613,15 +613,19 @@ h3 {
 .brand-marquee-group {
   display: flex;
   align-items: center;
-  gap: 38px;
-  padding: 14px 19px;
+  gap: 42px;
+  padding: 18px 22px;
 }
 .brand-marquee img {
   width: auto;
-  height: 38px;
-  max-width: 116px;
+  height: 54px;
+  max-width: 150px;
   object-fit: contain;
-  filter: grayscale(12%);
+}
+.brand-marquee img.brand-logo-crop {
+  width: 150px;
+  object-fit: cover;
+  object-position: center;
 }
 @keyframes brand-marquee {
   from {
@@ -708,7 +712,7 @@ h3 {
   background-image: url("../images/Categories/BuildCustomPC.jpg");
 }
 .photo-laptop {
-  background-image: url("../images/Categories/laptop.jpg");
+  background-image: url("../images/Categories/Laptop.avif");
 }
 .photo-printer {
   background-image: url("../images/Categories/EpsonPrinter.jpeg");
@@ -717,10 +721,10 @@ h3 {
   background-image: url("../images/Categories/UpgradeHardware.jpg");
 }
 .photo-network {
-  background-image: url("../images/UIcarousel/network.jpg");
+  background-image: url("../images/Categories/Network.webp");
 }
 .photo-cctv {
-  background-image: url("../images/UIcarousel/cctv.jpg");
+  background-image: url("../images/Categories/cctv.png");
 }
 .photo-software {
   background-image: url("../images/Categories/BillingSoftware.jpg");
@@ -956,7 +960,35 @@ h3 {
 .footer-col > a:hover {
   color: #fff;
 }
-.footer-contact p {
+.footer-contact-row,
+.footer-address {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.footer-contact-row {
+  font-size: 11px;
+  line-height: 1.8;
+}
+.footer-contact-row a {
+  color: var(--muted);
+}
+.footer-contact-row a:hover {
+  color: var(--orange);
+}
+.footer-contact-row svg,
+.footer-address svg {
+  flex: 0 0 15px;
+  width: 15px;
+  height: 15px;
+  margin-top: 3px;
+  fill: none;
+  stroke: var(--orange);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.footer-contact .footer-address {
   margin-top: 5px;
 }
 .footer-bottom {
@@ -1200,7 +1232,15 @@ h3 {
   color: var(--blue);
   display: grid;
   place-items: center;
-  font-size: 19px;
+}
+.contact-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 .contact-item small,
 .contact-item b {
@@ -1468,12 +1508,15 @@ h3 {
     display: none;
   }
   .brand-marquee-group {
-    gap: 24px;
-    padding: 10px 12px;
+    gap: 22px;
+    padding: 14px 14px;
   }
   .brand-marquee img {
-    height: 30px;
-    max-width: 96px;
+    height: 42px;
+    max-width: 120px;
+  }
+  .brand-marquee img.brand-logo-crop {
+    width: 120px;
   }
   .section {
     padding: 72px 0;
