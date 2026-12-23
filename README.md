@@ -1,42 +1,24 @@
-# The IT World — Static Website
+# SAMARTH INFOTECH Website
 
-A clean, responsive, multi-page HTML/CSS/JavaScript recreation based on the publicly visible content and page structure of https://theitworldindia.in/.
+A responsive static website for SAMARTH INFOTECH, serving customers in Kudal, Sindhudurg, Maharashtra.
 
-## Open in Visual Studio Code
+## Pages
 
-1. Extract `the-it-world-site.zip` to a folder.
-2. Open Visual Studio Code.
-3. Select **File → Open Folder** and choose the `the-it-world-site` folder.
-4. Open `index.html` in a browser, or install the **Live Server** extension and choose **Open with Live Server**.
+- `index.html` — Home
+- `services.html` — Services
+- `about.html` — About SAMARTH INFOTECH
+- `contact.html` — Contact details and enquiry form
 
-## Project structure
+## Run locally
 
-```text
-the-it-world-site/
-├── index.html
-├── services.html
-├── about.html
-├── contact.html
-├── README.md
-└── assets/
-    ├── css/
-    │   └── style.css
-    └── js/
-        └── main.js
-```
+Open `index.html` in a browser, or use Visual Studio Code with the Live Server extension.
 
-## Included
+## Deployment
 
-- Four responsive pages: Home, Services, About Us and Contact Us.
-- Shared stylesheet and JavaScript file.
-- Responsive mobile navigation.
-- Service detail anchor links.
-- Click-to-call, email and Google Maps links.
-- Contact form validation and `mailto:` handoff.
+The GitHub Actions workflow in `.github/workflows/static.yml` deploys the repository to GitHub Pages when changes are pushed to `main`. Configure a custom domain under the repository's **Settings → Pages**, then update the canonical URLs, social metadata, structured data, `robots.txt`, and `sitemap.xml` to use that domain.
 
-## Important notes
+## Notes
 
-- This is a front-end recreation, not a download of the original site's private source code.
-- The page copy and business contact details are based on publicly visible website content. Layout, styling and interactions have been recreated as clean editable code; exact pixel matching was not possible from the text-only page inspection.
-- Service photography and Google Fonts load from external providers, so an internet connection is needed for those assets. Replace the image URLs in `assets/css/style.css` with your own licensed/local images if required.
-- The contact form does not save or send data to a server. It opens the visitor's default email application with a prepared message. A real form submission requires a backend or form service.
+- The site uses HTML, CSS, and vanilla JavaScript; no build step is required.
+- The contact form validates fields and prepares an email in the visitor's default email application. It does not submit enquiries to a server.
+- Google Fonts and the embedded Google Map require an internet connection.
