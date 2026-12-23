@@ -1769,7 +1769,6 @@ h3 {
 }
 
 /* Clean white presentation: neutral surfaces and text. */
-.topbar,
 .hero,
 .page-hero,
 .stats-band,
@@ -1780,10 +1779,9 @@ h3 {
   color: var(--ink);
 }
 .topbar {
-  border-bottom: 1px solid var(--line);
-  color: var(--muted);
+  background: var(--orange);
+  color: #fff;
 }
-.topbar a:hover,
 .hero,
 .page-hero,
 .cta-section,
@@ -1794,6 +1792,11 @@ h3 {
 .brand-light b,
 .brand-light small {
   color: var(--ink);
+}
+.topbar .topbar-marquee-content a,
+.topbar .topbar-marquee-content a:hover {
+  color: #39ff14;
+  text-shadow: 0 0 6px rgba(57, 255, 20, 0.55);
 }
 .hero-grid {
   opacity: 0.35;
