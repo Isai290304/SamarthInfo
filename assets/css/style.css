@@ -456,22 +456,22 @@ h3 {
   );
 }
 .hero-slide-one {
-  background-image: url("../images/UIcarousel/background.jpg");
+  background-image: url("../images/optimized/background.jpg");
 }
 .hero-slide-two {
-  background-image: url("../images/UIcarousel/Shop.jpg");
+  background-image: url("../images/optimized/Shop.jpg");
 }
 .hero-slide-three {
-  background-image: url("../images/UIcarousel/dell.jpg");
+  background-image: url("../images/optimized/dell.jpg");
 }
 .hero-slide-four {
-  background-image: url("../images/UIcarousel/lenovo.jpg");
+  background-image: url("../images/optimized/lenovo.jpg");
 }
 .hero-slide-five {
-  background-image: url("../images/UIcarousel/printer.jpg");
+  background-image: url("../images/optimized/printer.jpg");
 }
 .hero-slide-six {
-  background-image: url("../images/UIcarousel/network.jpg");
+  background-image: url("../images/optimized/network.jpg");
 }
 .carousel-control {
   position: absolute;
@@ -747,7 +747,7 @@ h3 {
   background-image: url("../images/Categories/Network.webp");
 }
 .photo-cctv {
-  background-image: url("../images/Categories/cctv.png");
+  background-image: url("../images/optimized/cctv.jpg");
 }
 .photo-software {
   background-image: url("../images/Categories/BillingSoftware.jpg");
@@ -854,7 +854,7 @@ h3 {
 .story-photo {
   position: absolute;
   inset: 0 35px 25px 0;
-  background: url("../images/UIcarousel/Shop.jpg") center/cover;
+  background: url("../images/optimized/Shop.jpg") center/cover;
   border-radius: 3px;
 }
 .about-photo:after,
