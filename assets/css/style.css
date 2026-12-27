@@ -732,7 +732,7 @@ h3 {
   background: linear-gradient(0deg, rgba(11, 25, 43, 0.22), transparent 65%);
 }
 .photo-pc {
-  background-image: url("../images/Categories/BuildCustomPC.jpg");
+  background-image: url("../images/Categories/customPC.jpeg");
 }
 .photo-laptop {
   background-image: url("../images/Categories/Laptop.avif");
@@ -741,13 +741,13 @@ h3 {
   background-image: url("../images/Categories/EpsonPrinter.jpeg");
 }
 .photo-upgrade {
-  background-image: url("../images/Categories/UpgradeHardware.jpg");
+  background-image: url("../images/Categories/Hardwareupgrade.jpeg");
 }
 .photo-network {
   background-image: url("../images/Categories/Network.webp");
 }
 .photo-cctv {
-  background-image: url("../images/optimized/cctv.jpg");
+  background-image: url("../images/Categories/Camera.jpeg");
 }
 .photo-software {
   background-image: url("../images/Categories/BillingSoftware.jpg");
