@@ -131,8 +131,8 @@ img {
 .brand-mark {
   width: 43px;
   height: 43px;
-  border-radius: 12px;
-  object-fit: cover;
+  border-radius: 50%;
+  object-fit: contain;
   object-position: center;
   flex: 0 0 auto;
   box-shadow:
@@ -244,11 +244,18 @@ img {
   padding: 8px 14px;
   border-radius: 8px;
   background: #2b1a12;
-  font-family: "Baloo 2", "Noto Sans Devanagari", "Mangal", sans-serif;
+  font-family:
+    "Tiro Devanagari Marathi",
+    "Ams Manthan",
+    "Noto Serif Devanagari",
+    "Shruti",
+    "Mangal",
+    serif;
   font-size: clamp(40px, 4.5vw, 52px);
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.15;
-  letter-spacing: 0;
+  letter-spacing: -1.5px;
+  -webkit-text-stroke: 0.45px currentColor;
 }
 .hero-marathi-brand span:first-child {
   color: #ff9f1c;
@@ -735,7 +742,7 @@ h3 {
   background-image: url("../images/Categories/customPC.jpeg");
 }
 .photo-laptop {
-  background-image: url("../images/Categories/Laptop.avif");
+  background-image: url("../images/Categories/laptop.png");
 }
 .photo-printer {
   background-image: url("../images/Categories/EpsonPrinter.jpeg");
